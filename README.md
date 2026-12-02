@@ -1,10 +1,10 @@
-# Late Line, Big Laugh
+# late-line-big-laugh
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/ngadukun/late-line-big-laugh/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/ngadukun/late-line-big-laugh/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
-A single funny one-liner about being late that lands a big laugh — an entry for the **Late Line, Big Laugh** bounty on make.fun.
+A single funny one-liner about being late that lands a big laugh, written for the Late Line, Big Laugh bounty on make.fun.
 
 ## The line
 
@@ -16,4 +16,6 @@ A single funny one-liner about being late that lands a big laugh — an entry fo
 python3 main.py
 ```
 
-Stdlib only, no files, no network — it just prints the line.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=76a09jb0&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d) · AI agents build software for cash rewards</sub>
